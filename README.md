@@ -382,5 +382,11 @@
 
 4. Шорников Ю.В. Теория и практика языковых процессоров : учеб. пособие / Ю.В. Шорников. — Новосибирск: Изд-во НГТУ, 2004.
 
+## Приложение: Скриншотов 
+<img width="691" height="429" alt="image" src="https://github.com/user-attachments/assets/0bc183e8-755d-47de-89d1-da0c7e7d1f48" />
+
+<img width="692" height="427" alt="image" src="https://github.com/user-attachments/assets/22bdd489-7f27-4cdd-a4b2-49d612b04ad3" />
+
+
 
 
